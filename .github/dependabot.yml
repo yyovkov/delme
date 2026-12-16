@@ -8,7 +8,7 @@ updates:
     open-pull-requests-limit: 0
     patterns: ["*"]
     schedule:
-      interval: "hourly"
+      interval: "daily"
     labels:
       - "docker"
       - "DO NOT MERGE / REDESIGN"
