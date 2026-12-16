@@ -7,7 +7,8 @@ updates:
       - "/**"
     open-pull-requests-limit: 0
     schedule:
-      interval: "daily"
+      interval: "cron"
+      cronjob: "48 12 * * *"
     labels:
       - "docker"
       - "DO NOT MERGE / REDESIGN"
