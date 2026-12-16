@@ -6,7 +6,6 @@ updates:
       - "/"
       - "/**"
     open-pull-requests-limit: 0
-    patterns: ["*"]
     schedule:
       interval: "daily"
     labels:
