@@ -1,0 +1,13 @@
+version: 2
+
+updates:
+  - package-ecosystem: "docker"
+    directories:
+      - "./images/*"
+    open-pull-requests-limit: 0
+    patterns: ["*"]
+    schedule:
+      interval: "daily"
+    labels:
+      - "docker"
+      - "DO NOT MERGE / REDESIGN"
