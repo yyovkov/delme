@@ -2,7 +2,7 @@
 FROM europe-west1-docker.pkg.dev/triple-management/triple/protoc:1.65.1_26.1 AS protoc
 
 # Upstream golang toolchain, pulled through our registry cache
-FROM europe-west1-docker.pkg.dev/triple-management/dockerhub/library/golang:1.27.5-trixie AS golang
+FROM europe-west1-docker.pkg.dev/triple-management/dockerhub/library/golang:1.27.3-trixie AS golang
 
 RUN useradd -m -u 1000 user
 
